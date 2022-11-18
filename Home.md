@@ -1,4 +1,3 @@
-Welcome to the More-Recipes wiki!
 ALL Recipes:
 
 ![主要添加配方](https://user-images.githubusercontent.com/100365448/202716815-bcd885dd-a689-44be-a9b0-0a473ee5a845.gif)
