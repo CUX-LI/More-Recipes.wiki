@@ -1,0 +1,27 @@
+Welcome to the More-Recipes wiki!
+ALL Recipes:
+
+![主要添加配方](https://user-images.githubusercontent.com/100365448/202716815-bcd885dd-a689-44be-a9b0-0a473ee5a845.gif)
+![史蒂夫头颅配方](https://user-images.githubusercontent.com/100365448/202716839-9f67ed87-ddc4-445d-a602-c104aa1361dd.gif)
+![紫水晶母岩合成配方](https://user-images.githubusercontent.com/100365448/202716849-8e1d657f-3b9e-4888-8cc2-666dd95e6006.png)
+![收纳袋配方](https://user-images.githubusercontent.com/100365448/202716924-130db348-76fd-45d2-ad60-a0c509afacb4.gif)
+![附魔金苹果配方](https://user-images.githubusercontent.com/100365448/202716937-747341b6-84e3-421e-b5a2-e2edfe0ac52b.gif)
+![锁链甲合成配方](https://user-images.githubusercontent.com/100365448/202716947-7a7a132d-45ff-4e47-b031-090abeaf929e.gif)
+![金属马铠配方](https://user-images.githubusercontent.com/100365448/202716953-d7a1a284-078a-4db5-bff1-02ce5e9d3d91.gif)
+![刷怪蛋配方](https://user-images.githubusercontent.com/100365448/202716961-2e608cdb-628a-45a3-bdfb-36997c54ab97.gif)
+![钟配方](https://user-images.githubusercontent.com/100365448/202716974-14a71f33-35c7-4c15-af10-2adb5cef333a.gif)
+![荧光墨囊配方3](https://user-images.githubusercontent.com/100365448/202717024-23785cfb-ce5f-4e5b-b0b5-90f0fff46861.png)
+![毒马铃薯配方](https://user-images.githubusercontent.com/100365448/202717037-76d96f6e-8ac5-4a82-9906-284e9c1a64f3.gif)
+![更多发光物品展示框配方](https://user-images.githubusercontent.com/100365448/202717045-07d827cb-6d24-451c-9eb7-6c47f72dbbbf.gif)
+![清洗地图配方](https://user-images.githubusercontent.com/100365448/202717053-61b14128-cd4a-4b13-8d11-5a67aea44d3e.gif)
+![伪迷之炖菜配方](https://user-images.githubusercontent.com/100365448/202717062-ea13a87d-7dd2-4093-a95b-fedfb56046cc.gif)
+![稀释龙息](https://user-images.githubusercontent.com/100365448/202717066-72cf7899-d100-45ca-bf43-a1cfe57287ec.png)
+![荧光墨囊配方](https://user-images.githubusercontent.com/100365448/202717067-45f8ca86-9310-40a3-935b-c82f06a0d9f7.gif)
+![荧光墨囊配方1](https://user-images.githubusercontent.com/100365448/202717069-8d4da1b8-46d5-41d1-af67-0f159f87cbf1.png)
+![荧光墨囊配方2](https://user-images.githubusercontent.com/100365448/202717072-bed2198f-0799-4128-ba45-f3ba2d26f451.png)
+![矿石锻造配方](https://user-images.githubusercontent.com/100365448/202717118-9f41c14b-6f41-4a6e-a477-a2f1cc0e4066.gif)
+![锁链盔甲升级配方](https://user-images.githubusercontent.com/100365448/202717130-2632f637-fa5a-4cef-b96b-e0835220e893.gif)
+![紫水晶锻造配方](https://user-images.githubusercontent.com/100365
+![紫水晶切割配方](https://user-images.githubusercontent.com/100365448/202717148-4ecc2b42-f471-4985-b1e6-8d844da07e9d.gif)
+448/202717132-48538417-9043-4a68-b4ed-56ff096aaadb.gif)
+![肉皮革配方](https://user-images.githubusercontent.com/100365448/202717175-33cb3c8c-250f-48a5-a683-ae3815568d38.gif)
