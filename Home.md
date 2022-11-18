@@ -30,8 +30,6 @@ ALL Recipes:
 
 ![荧光墨囊配方](https://user-images.githubusercontent.com/100365448/202717067-45f8ca86-9310-40a3-935b-c82f06a0d9f7.gif)
 
-![肉皮革配方](https://user-images.githubusercontent.com/100365448/202717448-032a1aba-7a64-44ff-8438-396d4bc4ad2b.gif)
-
 ![紫水晶切割配方](https://user-images.githubusercontent.com/100365448/202717479-4ef6a523-c3e5-4729-9838-1313ed2715e2.gif)
 
 ![矿石锻造配方](https://user-images.githubusercontent.com/100365448/202717520-753adedf-9a9f-4c8e-9f10-c7973152b8cd.gif)
@@ -39,4 +37,6 @@ ALL Recipes:
 ![锁链盔甲升级配方](https://user-images.githubusercontent.com/100365448/202717528-edf0891e-ba19-42ab-a7e1-8a8adc88717b.gif)
 
 ![紫水晶锻造配方](https://user-images.githubusercontent.com/100365448/202717532-71638923-6fb9-42b3-98e7-035dfb9c7235.gif)
+
+![肉皮革配方](https://user-images.githubusercontent.com/100365448/202717448-032a1aba-7a64-44ff-8438-396d4bc4ad2b.gif)
 
