@@ -8,8 +8,6 @@ ALL Recipes:
 
 ![史蒂夫头颅配方](https://user-images.githubusercontent.com/100365448/202716839-9f67ed87-ddc4-445d-a602-c104aa1361dd.gif)
 
-![紫水晶母岩合成配方](https://user-images.githubusercontent.com/100365448/202861487-c4efb975-9dbd-42a8-b1d4-5a67191fc001.gif)
-
 ![收纳袋配方](https://user-images.githubusercontent.com/100365448/202716924-130db348-76fd-45d2-ad60-a0c509afacb4.gif)
 
 ![附魔金苹果配方](https://user-images.githubusercontent.com/100365448/202716937-747341b6-84e3-421e-b5a2-e2edfe0ac52b.gif)
@@ -32,6 +30,7 @@ ALL Recipes:
 凋零骷髅刷怪蛋配方  骷髅刷怪蛋配方     苦力怕刷怪蛋配方
 
 
+![肉皮革配方](https://user-images.githubusercontent.com/100365448/202717448-032a1aba-7a64-44ff-8438-396d4bc4ad2b.gif)
 
 ![钟配方](https://user-images.githubusercontent.com/100365448/202716974-14a71f33-35c7-4c15-af10-2adb5cef333a.gif)
 
@@ -47,13 +46,13 @@ ALL Recipes:
 
 ![荧光墨囊配方](https://user-images.githubusercontent.com/100365448/202717067-45f8ca86-9310-40a3-935b-c82f06a0d9f7.gif)
 
-![紫水晶切割配方](https://user-images.githubusercontent.com/100365448/202717479-4ef6a523-c3e5-4729-9838-1313ed2715e2.gif)
-
 ![矿石锻造配方](https://user-images.githubusercontent.com/100365448/202717520-753adedf-9a9f-4c8e-9f10-c7973152b8cd.gif)
 
 ![锁链盔甲升级配方](https://user-images.githubusercontent.com/100365448/202717528-edf0891e-ba19-42ab-a7e1-8a8adc88717b.gif)
 
 ![紫水晶锻造配方](https://user-images.githubusercontent.com/100365448/202717532-71638923-6fb9-42b3-98e7-035dfb9c7235.gif)
 
-![肉皮革配方](https://user-images.githubusercontent.com/100365448/202717448-032a1aba-7a64-44ff-8438-396d4bc4ad2b.gif)
+![紫水晶母岩合成配方](https://user-images.githubusercontent.com/100365448/202861487-c4efb975-9dbd-42a8-b1d4-5a67191fc001.gif)
+
+![紫水晶切割配方](https://user-images.githubusercontent.com/100365448/202717479-4ef6a523-c3e5-4729-9838-1313ed2715e2.gif)
 
