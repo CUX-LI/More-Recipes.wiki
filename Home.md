@@ -32,8 +32,6 @@ ALL Recipes:
 
 ![肉皮革配方](https://user-images.githubusercontent.com/100365448/202717448-032a1aba-7a64-44ff-8438-396d4bc4ad2b.gif)
 
-![钟配方](https://user-images.githubusercontent.com/100365448/202716974-14a71f33-35c7-4c15-af10-2adb5cef333a.gif)
-
 ![毒马铃薯配方](https://user-images.githubusercontent.com/100365448/202717037-76d96f6e-8ac5-4a82-9906-284e9c1a64f3.gif)
 
 ![更多发光物品展示框配方](https://user-images.githubusercontent.com/100365448/202717045-07d827cb-6d24-451c-9eb7-6c47f72dbbbf.gif)
