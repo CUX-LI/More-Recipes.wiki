@@ -1,7 +1,10 @@
 ALL Recipes:
 
 ![主要添加配方](https://user-images.githubusercontent.com/100365448/202861464-10dc9519-8736-4d93-8988-2bdd4a32a992.gif)
+
 注：其中湿海绵配方：鹿角珊瑚块*9=湿海绵*4
+
+
 
 ![史蒂夫头颅配方](https://user-images.githubusercontent.com/100365448/202716839-9f67ed87-ddc4-445d-a602-c104aa1361dd.gif)
 
@@ -27,6 +30,8 @@ ALL Recipes:
 猪刷怪蛋配方       牛刷怪蛋配方        鲑鱼刷怪蛋配方
 鳕鱼刷怪蛋配方     鸡刷怪蛋配方        僵尸刷怪蛋配方 
 凋零骷髅刷怪蛋配方  骷髅刷怪蛋配方     苦力怕刷怪蛋配方
+
+
 
 ![钟配方](https://user-images.githubusercontent.com/100365448/202716974-14a71f33-35c7-4c15-af10-2adb5cef333a.gif)
 
